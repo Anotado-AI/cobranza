@@ -1,0 +1,55 @@
+/* Lo poco que Cobranza agrega a los estilos del armazón. */
+.cob-limite { display: grid; gap: var(--e2); }
+.cob-limite-barra { display: flex; gap: 2px; height: 12px; border-radius: 6px; overflow: hidden; background: var(--tono-edf2f8); }
+.cob-limite-barra i { display: block; background: var(--azul); min-width: 3px; }
+.cob-limite-barra i[data-tono="mal"] { background: var(--rojo); }
+.cob-limite p { margin: 0; }
+.cob-efecto { margin: 6px 0 0; font-weight: 600; }
+.cob-efecto[data-tono="bien"] { color: var(--verde-hondo); }
+.cob-efecto[data-tono="mal"] { color: var(--rojo); }
+.v-llave + .v-llave { margin-top: 10px; padding-top: 12px; border-top: 1px solid var(--raya); }
+.cob-sub { margin: 14px 0 2px; font-size: 15px; font-weight: 600; color: var(--tinta); }
+.cob-pago { display: flex; justify-content: space-between; align-items: baseline; margin: 0; font-size: 15px; font-weight: 600; }
+.cob-ligas { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 8px; }
+@media (max-width: 999px) { .cob-ligas { gap: 0 22px; margin-top: 4px; } .cob-ligas > * { min-height: 44px; } }
+.cob-promesas .v-segmentos { grid-auto-columns: auto; }
+.cob-promesas .v-segmentos button { display: grid; justify-items: center; align-content: center; gap: 1px; min-height: 48px; padding: 4px 6px; font-size: 12px; line-height: 1.2; }
+.cob-promesas .v-segmentos b { font-size: 16px; }
+@media (max-width: 1199px) { .cob-largo { display: none; } }
+.cob-ficha { display: contents; }
+@media (max-width: 899px) { .cob-ficha .v-ficha-cab .v-regresa { margin-bottom: -4px; } }
+.cob-pie { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0; padding: 0 var(--e1); }
+.cob-pie p { margin: 0; }
+.cob-directorio .v-r-monto { text-align: right; }
+@media (min-width: 1000px) and (max-width: 1399px) { .cob-directorio .v-lista-controles { grid-template-columns: minmax(0, 1fr); gap: 10px; } }
+@media (max-width: 359px) { .cob-promesas .v-segmentos button { padding: 4px 3px; } }
+.cob-directorio .v-r-monto small { margin-left: -90px; white-space: nowrap; }
+/* La ficha acompaña a la lista al bajar, y el buscador enseña un solo marco. */
+@media (min-width: 1000px) { .cob-ficha:has(> .v-ficha-lado) { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow-y: auto; overscroll-behavior: contain; } }
+.cob-directorio .v-busca input:focus-visible { outline: none; }
+.cob-dia { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 14px; min-height: 44px; margin: 0; padding: 4px 12px; border-radius: 13px; background: var(--tono-f1f6fc); font-weight: 600; }
+/* Tres botones al pie de una hoja caben en un celular angosto. */
+@media (max-width: 430px) { .v-hoja-pie:has(> .v-boton:nth-child(3)) .v-boton { padding-inline: 8px !important; } }
+/* Lo que entra esta semana: la barra y, abajo, lo probable y lo que está en duda con sus partes. */
+.cob-entra .v-partes-lista { display: none; }
+.cob-entra-dos { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 14px 40px; margin-top: 14px !important; }
+.cob-entra-dos h3 { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding-bottom: 7px; border-bottom: 1px solid var(--raya); font-size: 16px; font-weight: 600; }
+.cob-entra-dos h3 i { display: inline-block; width: 11px; height: 11px; margin-right: 9px; border-radius: 3.5px; background: var(--g-naranja); }
+.cob-entra-dos ul { margin: 3px 0 0; padding: 0; list-style: none; }
+.cob-entra-dos li { display: grid; grid-template-columns: 11px 1fr auto; align-items: center; gap: 9px; padding: 4px 0; font-size: 14.5px; }
+.cob-entra-dos li i { width: 11px; height: 11px; border-radius: 3.5px; background: var(--azul); }
+.cob-entra-dos li[data-tono="verde"] i { background: var(--g-verde); } .cob-entra-dos li[data-tono="claro"] i { background: var(--g-claro); } .cob-entra-dos li[data-tono="naranja"] i { background: var(--g-naranja); }
+.cob-entra-dos b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.cob-entra-dos li b { font-weight: 400; }
+.cob-entra-dos p { margin: 3px 0 0; } .cob-entra-dos p .v-enlace { min-height: 0; vertical-align: -3px; font-size: 1em !important; }
+.cob-leyenda { display: flex; flex-wrap: wrap; gap: 4px 15px; margin: 9px 0 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--sec); }
+.cob-leyenda li { display: inline-flex; align-items: center; gap: 6px; } .cob-leyenda i { width: 10px; height: 10px; border-radius: 3px; background: var(--azul); }
+.cob-leyenda li[data-tono="verde"] i { background: var(--g-verde); } .cob-leyenda li[data-tono="claro"] i { background: var(--g-claro); }
+.cob-entra-dos section:last-child h3 span { color: var(--naranja-hondo, #914607); }
+@media (max-width: 999px) {
+  .cob-entra-dos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 9px !important; }
+  .cob-entra-dos h3 { flex-direction: column; gap: 2px; font-size: 14px; border: 0; padding: 0; }
+  .cob-entra-dos h3 b { font-size: clamp(16px, 4.8vw, 20px); overflow-wrap: anywhere; }
+  .cob-desglose { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 14px; margin-top: 6px !important; }
+  .cob-desglose .v-enlace { flex-shrink: 0; }
+}

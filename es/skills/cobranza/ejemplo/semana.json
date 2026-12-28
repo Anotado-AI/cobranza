@@ -1,0 +1,67 @@
+{
+ "empresa": {
+  "nombre": "Herrajes Monte Cedro",
+  "firma": "Fabiola Rentería"
+ },
+ "hoy": "2027-03-16",
+ "pasos": [
+  {
+   "hoy": "2027-03-09",
+   "carga": "clientes",
+   "archivo": "clientes.csv"
+  },
+  {
+   "hoy": "2027-03-09",
+   "carga": "pagadas",
+   "archivo": "facturas_pagadas.csv"
+  },
+  {
+   "hoy": "2027-03-09",
+   "carga": "saldos",
+   "archivo": "saldos_8_marzo.csv",
+   "corte": "2027-03-08"
+  },
+  {
+   "hoy": "2027-03-09",
+   "cliente": "Remodelaciones Casa Lista",
+   "resultado": "prometio",
+   "pagos": [
+    {
+     "para": "2027-03-12",
+     "monto": 10000
+    },
+    {
+     "para": "2027-03-19",
+     "monto": 17330
+    }
+   ],
+   "dice": "Remodelaciones Casa Lista prometió $10,000 para el viernes y $17,330 para el 19 de marzo"
+  },
+  {
+   "hoy": "2027-03-09",
+   "cliente": "Muebles Hilo Negro",
+   "resultado": "no_contesto",
+   "dice": "Muebles Hilo Negro no contestó"
+  },
+  {
+   "hoy": "2027-03-09",
+   "cliente": "Maderas Paso Hondo",
+   "resultado": "dice_que_pago",
+   "dice": "Maderas Paso Hondo dice que ya pagó"
+  },
+  {
+   "hoy": "2027-03-09",
+   "cliente": "Hoteles Bahía Serena",
+   "resultado": "pidio_aclaracion",
+   "motivo": "Llegó menos de lo que pidió",
+   "responsable": "Almacén",
+   "dice": "Hoteles Bahía Serena pidió una aclaración"
+  },
+  {
+   "hoy": "2027-03-16",
+   "carga": "saldos",
+   "archivo": "saldos_15_marzo.csv",
+   "corte": "2027-03-15"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "cobranza",
+  "owner": {
+    "name": "Anotado",
+    "url": "https://anotado.ai"
+  },
+  "plugins": [
+    {
+      "name": "cobranza",
+      "source": "./es",
+      "version": "1.0.0",
+      "description": "Arma en la computadora de la persona una app de cobranza con su antigüedad de saldos: a qué clientes llamarles hoy, promesas de pago y cuánto dinero entra cada semana. Úsala cuando pida armar o actualizar su app de cobranza."
+    }
+  ]
+}

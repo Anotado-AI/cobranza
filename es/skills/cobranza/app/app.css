@@ -1,0 +1,20 @@
+/* Lo poco que esta página necesita además de las piezas. */
+.c-cambio { display: grid; gap: 12px; } .c-cambio > * { margin: 0 !important; }
+.c-cambio-frase { padding: 2px 2px 4px; } .c-cambio-frase h3 { font-size: 19px; line-height: 1.26; letter-spacing: -.022em; font-weight: 700; } .c-cambio-frase p { margin-top: 5px; color: var(--sec); line-height: 1.42; }
+/* Aquí hay una sola app: sobran el regreso a las demás y su botón. */
+.v-otras, .v-app-regresa { display: none !important; }
+/* Mis archivos */
+.a-suelta { display: grid; justify-items: center; gap: 6px; padding: 26px 18px; border: 1.5px dashed color-mix(in srgb, var(--azul) 38%, #C9D2DC); border-radius: 16px; background: color-mix(in srgb, var(--azul) 4%, #fff); text-align: center; cursor: pointer; }
+.a-suelta:hover, .a-suelta[data-encima] { border-color: var(--azul); background: color-mix(in srgb, var(--azul) 9%, #fff); }
+.a-suelta b { font-size: 17px; } .a-suelta small { color: var(--sec); font-size: var(--t2); line-height: 1.4; }
+.a-suelta input { position: absolute; opacity: 0; width: 1px; height: 1px; } .a-suelta:focus-within { outline: 3px solid rgb(69 172 255 / .5); outline-offset: 2px; }
+.a-columnas { display: grid; gap: 10px; margin: 0; }
+.a-columnas label { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); align-items: center; gap: 10px; font-size: 15px; }
+.a-columnas label > span { font-weight: 600; } .a-columnas small { display: block; font-weight: 400; color: var(--sec); font-size: var(--t2); }
+.a-columnas select, .a-escoge { width: 100%; min-height: 44px; padding: 0 34px 0 12px; border: 1px solid #C2D1E2; border-radius: 13px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23526377' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5 6 6.5l5-5'/%3E%3C/svg%3E") no-repeat right 12px center; appearance: none; font: inherit; font-size: 16px; color: var(--tinta); text-overflow: ellipsis; }
+.a-columnas label[data-falta] select { border-color: var(--rojo); box-shadow: 0 0 0 3px rgb(185 44 37 / .12); }
+.a-dos { display: grid; gap: 12px; } @media (min-width: 640px) { .a-dos { grid-template-columns: 1fr 1fr; } }
+.a-suma { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -.02em; } .a-suma + p { margin-top: 4px; }
+.a-avisos { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; line-height: 1.42; }
+
+.v-consejo .v-boton { margin-top: 10px; }

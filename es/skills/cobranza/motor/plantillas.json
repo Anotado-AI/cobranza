@@ -1,0 +1,97 @@
+{
+  "casos": {
+    "primer_atraso": {
+      "tono": "Amable",
+      "whatsapp": "{saludo}. {soy} {La_deuda}. Todavía no nos llega el pago. ¿Me ayudas a ver si ya está programado? Si ya lo mandaste, pásame el comprobante para buscarlo en el banco. Gracias.",
+      "correo": {
+        "asunto": "Pago pendiente de {la_factura}",
+        "texto": "{saludo}:\n\n{La_deuda}. Todavía no nos llega el pago.\n\n¿Me ayudas a ver si ya está programado? Si te falta la remisión o el XML, dime y te los mando hoy. Si ya pagaste, pásame el comprobante para buscarlo en el banco.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "vence_hoy": {
+      "tono": "Breve",
+      "whatsapp": "{saludo}. {soy} Te recuerdo que {la_deuda}. ¿Me confirmas si sale hoy el pago? Si necesitas el XML o los datos de la cuenta, te los mando.",
+      "correo": {
+        "asunto": "Vencimiento de hoy: {la_factura}",
+        "texto": "{saludo}:\n\nTe recuerdo que {la_deuda}. ¿Me confirmas si sale hoy el pago?\n\nSi necesitas el XML o los datos de la cuenta, te los mando.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "promesa_de_hoy": {
+      "tono": "Breve",
+      "whatsapp": "{saludo}. {soy} Hoy es el día que nos diste para el pago de {falta}. ¿Ya quedó programado? Mándame el comprobante en cuanto salga, por favor.",
+      "correo": {
+        "asunto": "El pago de hoy por {falta}",
+        "texto": "{saludo}:\n\nHoy es el día que nos diste para el pago de {falta}, de {la_factura}. ¿Ya quedó programado?\n\nMándame el comprobante en cuanto salga, por favor.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "promesa_rota": {
+      "tono": "Firme y cortés",
+      "whatsapp": "{saludo}. {soy} Quedamos en que {fecha_prometida} nos pagabas {monto_prometido} y el pago no llegó. Necesito que hoy me confirmes una nueva fecha. {propuesta} Si no te acomoda, dime qué monto y qué fecha sí puedes cumplir.",
+      "correo": {
+        "asunto": "El pago de {monto_prometido} no llegó",
+        "texto": "{saludo}:\n\nQuedamos en que {fecha_prometida} nos pagabas {monto_prometido}, de {la_factura}, y el pago no llegó.\n\nNecesito que hoy me confirmes una nueva fecha. {propuesta} Si no te acomoda, dime qué monto y qué fecha sí puedes cumplir.\n\nQuedo al pendiente de tu respuesta.\n\n{firma}\n{empresa}"
+      }
+    },
+    "promesa_en_parte": {
+      "tono": "Firme y cortés",
+      "whatsapp": "{saludo}. {soy} Recibimos {pagado}, gracias. De lo que nos prometiste para {fecha_prometida} faltan {falta}. {propuesta} Confírmamelo hoy, por favor.",
+      "correo": {
+        "asunto": "Faltan {falta} del pago acordado",
+        "texto": "{saludo}:\n\nRecibimos {pagado}, gracias. De lo que nos prometiste para {fecha_prometida} faltan {falta}, de {la_factura}.\n\n{propuesta} Confírmamelo hoy, por favor.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "sin_gestion": {
+      "tono": "Directo",
+      "whatsapp": "{saludo}. {soy} {La_deuda}. {atraso} y no tenemos fecha de pago. {propuesta} Si hay algún problema con la factura o con la entrega, dímelo hoy y lo vemos.",
+      "correo": {
+        "asunto": "Necesitamos una fecha de pago para {la_factura}",
+        "texto": "{saludo}:\n\n{La_deuda}. {atraso} y no tenemos fecha de pago.\n\n{propuesta} Si hay algún problema con la factura o con la entrega, dímelo hoy y lo vemos.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "aclaracion": {
+      "tono": "Reconoce el reclamo",
+      "whatsapp": "{saludo}. {soy} Ya tenemos tu aclaración de {la_factura}: {motivo}. {quien_lo_ve} y te contestamos a más tardar {contesta}. Mientras lo resolvemos, ¿puedes programar el pago de la parte que no tiene problema?",
+      "correo": {
+        "asunto": "Tu aclaración de {la_factura}",
+        "texto": "{saludo}:\n\nYa tenemos tu aclaración de {la_factura}: {motivo}.\n\n{quien_lo_ve} y te contestamos a más tardar {contesta}. Mientras lo resolvemos, ¿puedes programar el pago de la parte que no tiene problema?\n\nGracias por avisarnos.\n\n{firma}\n{empresa}"
+      }
+    },
+    "resuelta": {
+      "tono": "Cortés y directo",
+      "whatsapp": "{saludo}. {soy} Ya quedó resuelta tu aclaración. {La_deuda}. {propuesta} Si algo todavía no te cuadra, dímelo hoy y lo vemos.",
+      "correo": {
+        "asunto": "Ya quedó resuelta tu aclaración de {la_factura}",
+        "texto": "{saludo}:\n\nYa quedó resuelta tu aclaración. {La_deuda}.\n\n{propuesta} Si algo todavía no te cuadra, dímelo hoy y lo vemos.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "confirmar_promesa": {
+      "tono": "Breve",
+      "whatsapp": "{saludo}. {soy} Te escribo para confirmar lo que quedamos de {la_factura}: {pagos_acordados}. ¿Sigue en pie? {pide_pendiente}Si algo cambia, avísame hoy, por favor.",
+      "correo": {
+        "asunto": "Confirmar tu pago de {falta}",
+        "texto": "{saludo}:\n\nTe escribo para confirmar lo que quedamos de {la_factura}: {pagos_acordados}.\n\n¿Sigue en pie? {pide_pendiente}Si algo cambia, avísame hoy, por favor.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "seguimiento": {
+      "tono": "Breve",
+      "whatsapp": "{saludo}. {soy} Te busqué y no he tenido respuesta. {La_deuda}. {propuesta}",
+      "correo": {
+        "asunto": "Seguimiento de {la_factura}",
+        "texto": "{saludo}:\n\nTe busqué y no he tenido respuesta. {La_deuda}.\n\n{propuesta} Si prefieres que hablemos, dime a qué hora te marco.\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    },
+    "comprobante": {
+      "tono": "Cortés",
+      "whatsapp": "{saludo}. {soy} Nos comentaste que ya se hizo el pago de {la_factura}, pero todavía no veo el depósito de {monto}. ¿Me mandas el comprobante para rastrearlo en el banco?",
+      "correo": {
+        "asunto": "Comprobante del pago de {la_factura}",
+        "texto": "{saludo}:\n\nNos comentaste que ya se hizo el pago de {la_factura}, pero todavía no veo el depósito de {monto}.\n\n¿Me mandas el comprobante para rastrearlo en el banco?\n\nGracias.\n\n{firma}\n{empresa}"
+      }
+    }
+  },
+  "avisos": {
+    "confirma": "{saludo}. Quedamos en esto: {lo_prometido}. Cuando hagas el depósito, mándame el comprobante para aplicarlo a tu cuenta. ¿Me lo confirmas por aquí? Gracias.",
+    "detiene": "{saludo_vendedor}. No le surtas a {cliente} hasta nuevo aviso. Tiene {vencido} vencidos y debe {debe} en total. Si ya le prometiste un pedido, háblame antes de que salga.",
+    "surte": "{saludo_vendedor}. Ya se le puede volver a surtir a {cliente}. Su saldo actual es de {debe}."
+  }
+}

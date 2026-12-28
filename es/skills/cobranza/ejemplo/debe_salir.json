@@ -1,0 +1,19 @@
+{
+ "hoy": "2027-03-09",
+ "corte": "2027-03-08",
+ "clientes": 20,
+ "pagadas": 289,
+ "saldos": {
+  "facturas": 32,
+  "suma": 1118023.5,
+  "facturas_vencidas": 9,
+  "vencido": 270310.5
+ },
+ "segunda_carga": {
+  "hoy": "2027-03-16",
+  "corte": "2027-03-15",
+  "facturas": 26,
+  "suma": 1038523,
+  "nuevas": 3
+ }
+}
